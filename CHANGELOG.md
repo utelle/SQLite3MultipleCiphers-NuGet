@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.8.0] - 2026-12-10
+
+### Changed
+
+- Based on [SQLite3 Multiple Ciphers 2.8.0](https://github.com/utelle/SQLite3MultipleCiphers/releases/tag/v2.8.0) and [SQLite 3.54.1](https://sqlite.org/releaselog/3_54_1.html)
+- Security fix: symbol collision with libsodium when linking statically ([GHSA-r3rv-3mw2-rv5c](https://github.com/utelle/SQLite3MultipleCiphers/security/advisories/GHSA-r3rv-3mw2-rv5c)). Packages 2.6.1, 2.7.0 and 2.7.1 are affected; an update is recommended.
+- Added target .NET 11 (WebAssembly native assets)
+
 ## [2.7.1] - 2026-11-15
 
 ### Changed
@@ -118,6 +126,8 @@ Details can be found in the [SQLite3MC change log](https://github.com/utelle/SQL
 
 
 [Unreleased]: ../../compare/v2.7.0...HEAD
+[2.8.0]: ../../compare/v2.7.1...v2.8.0
+[2.7.1]: ../../compare/v2.7.0...v2.7.1
 [2.7.0]: ../../compare/v2.6.1...v2.7.0
 [2.6.1]: ../../compare/v2.4.0...v2.6.1
 [2.4.0]: ../../compare/v2.3.6...v2.4.0

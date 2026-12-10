@@ -15,9 +15,10 @@ This library provides C#/.NET bindings for [SQLite3 Multiple Ciphers](https://ut
 
 ## Version history
 
-* 2.7.1 - *November 2026*
-  - Update to _SQLite3 Multiple Ciphers_ version 2.7.1 based on _SQLite_ version 3.54.1
-  - Fixed issue [#309](https://github.com/utelle/SQLite3MultipleCiphers/issues/#309) - `sqlite3_rekey` did not use the transient cipher parameter values, if the old and new cipher scheme were identical. Instead the default values were used. The expected behaviour has been restored.
+* 2.8.0 - *December 2026*
+  - Update on [SQLite3 Multiple Ciphers 2.8.0](https://github.com/utelle/SQLite3MultipleCiphers/releases/tag/v2.8.0) and [SQLite 3.54.1](https://sqlite.org/releaselog/3_54_1.html)
+  - Security fix: symbol collision with libsodium when linking statically ([GHSA-r3rv-3mw2-rv5c](https://github.com/utelle/SQLite3MultipleCiphers/security/advisories/GHSA-r3rv-3mw2-rv5c)). Packages 2.6.1, 2.7.0 and 2.7.1 are affected; an update is recommended.
+  - Added target .NET 11 (WebAssembly native assets)
 
 **An update is recommended.**
 
